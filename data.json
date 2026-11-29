@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-29T04:03:13.423758Z",
+ "generated": "2026-11-29T05:03:12.828755Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
   "today": {
    "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 57.6
+   "impressions": 0,
+   "ctr": 0.0,
+   "position": 0.0
   },
   "d7": {
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 10,
    "ctr": 0,
-   "position": 23
+   "position": 37.6
   },
   "d28": {
    "clicks": 0,
-   "impressions": 87,
+   "impressions": 92,
    "ctr": 0,
-   "position": 22.4
+   "position": 24.3
   },
   "indexed": 64,
   "total_urls": 82,
@@ -28,9 +28,9 @@
  },
  "coverage_states": {
   "Submitted and indexed": 64,
-  "Discovered - currently not indexed": 11,
+  "Discovered - currently not indexed": 13,
   "Crawled - currently not indexed": 2,
-  "URL is unknown to Google": 5
+  "URL is unknown to Google": 3
  },
  "pending": [
   {
@@ -59,7 +59,7 @@
   },
   {
    "url": "https://rootearn.com/disclaimer/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdisclaimer%2F"
   },
@@ -95,7 +95,7 @@
   },
   {
    "url": "https://rootearn.com/freelance-rate-calculator/",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Ffreelance-rate-calculator%2F"
   },
@@ -125,13 +125,13 @@
   },
   {
    "url": "https://rootearn.com/shipt-shopper-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fshipt-shopper-pay-2026%2F"
   },
   {
    "url": "https://rootearn.com/terms/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fterms%2F"
   },
@@ -271,7 +271,7 @@
   },
   {
    "url": "https://rootearn.com/disclaimer/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdisclaimer%2F"
   },
@@ -319,7 +319,7 @@
   },
   {
    "url": "https://rootearn.com/freelance-rate-calculator/",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Ffreelance-rate-calculator%2F"
   },
@@ -553,7 +553,7 @@
   },
   {
    "url": "https://rootearn.com/shipt-shopper-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fshipt-shopper-pay-2026%2F"
   },
@@ -589,7 +589,7 @@
   },
   {
    "url": "https://rootearn.com/terms/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fterms%2F"
   },
@@ -637,11 +637,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-13",
-   "clicks": 0,
-   "impressions": 2
-  },
   {
    "date": "2026-11-14",
    "clicks": 0,
@@ -706,14 +701,19 @@
    "date": "2026-11-26",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-11-27",
+   "clicks": 0,
+   "impressions": 5
   }
  ],
  "top_pages": [
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 2,
-   "position": 6.5
+   "impressions": 3,
+   "position": 23
   },
   {
    "page": "/1099-tax-calculator/",
@@ -790,8 +790,8 @@
   {
    "page": "/how-much-does-amazon-flex-pay/",
    "clicks": 0,
-   "impressions": 9,
-   "position": 50.8
+   "impressions": 13,
+   "position": 53
   },
   {
    "page": "/how-much-does-doordash-pay/",
