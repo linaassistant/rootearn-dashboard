@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-06T04:03:12.554302Z",
+ "generated": "2026-12-06T05:03:12.481675Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
   "today": {
    "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 42
+   "impressions": 0,
+   "ctr": 0.0,
+   "position": 0.0
   },
   "d7": {
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 19,
    "ctr": 0,
-   "position": 49.5
+   "position": 45.7
   },
   "d28": {
    "clicks": 0,
-   "impressions": 39,
+   "impressions": 41,
    "ctr": 0,
-   "position": 44.8
+   "position": 45.8
   },
   "indexed": 64,
   "total_urls": 82,
@@ -28,9 +28,9 @@
  },
  "coverage_states": {
   "Submitted and indexed": 64,
-  "Discovered - currently not indexed": 12,
-  "Crawled - currently not indexed": 2,
-  "URL is unknown to Google": 4
+  "Discovered - currently not indexed": 15,
+  "URL is unknown to Google": 1,
+  "Crawled - currently not indexed": 2
  },
  "pending": [
   {
@@ -41,7 +41,7 @@
   },
   {
    "url": "https://rootearn.com/category/make-money-online/",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fcategory%2Fmake-money-online%2F"
   },
@@ -65,7 +65,7 @@
   },
   {
    "url": "https://rootearn.com/doordash-driver-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdoordash-driver-pay-2026%2F"
   },
@@ -77,7 +77,7 @@
   },
   {
    "url": "https://rootearn.com/editorial-policy/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Feditorial-policy%2F"
   },
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://rootearn.com/make-money-online-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fmake-money-online-2026%2F"
   },
@@ -125,7 +125,7 @@
   },
   {
    "url": "https://rootearn.com/shipt-shopper-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fshipt-shopper-pay-2026%2F"
   },
@@ -211,7 +211,7 @@
   },
   {
    "url": "https://rootearn.com/category/make-money-online/",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fcategory%2Fmake-money-online%2F"
   },
@@ -277,7 +277,7 @@
   },
   {
    "url": "https://rootearn.com/doordash-driver-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdoordash-driver-pay-2026%2F"
   },
@@ -289,7 +289,7 @@
   },
   {
    "url": "https://rootearn.com/editorial-policy/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Feditorial-policy%2F"
   },
@@ -475,7 +475,7 @@
   },
   {
    "url": "https://rootearn.com/make-money-online-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fmake-money-online-2026%2F"
   },
@@ -553,7 +553,7 @@
   },
   {
    "url": "https://rootearn.com/shipt-shopper-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fshipt-shopper-pay-2026%2F"
   },
@@ -638,11 +638,6 @@
  ],
  "daily": [
   {
-   "date": "2026-11-20",
-   "clicks": 0,
-   "impressions": 1
-  },
-  {
    "date": "2026-11-21",
    "clicks": 0,
    "impressions": 0
@@ -706,6 +701,11 @@
    "date": "2026-12-03",
    "clicks": 0,
    "impressions": 0
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 0,
+   "impressions": 4
   }
  ],
  "top_pages": [
@@ -770,6 +770,12 @@
    "position": 14
   },
   {
+   "page": "/gopuff-driver-pay-2026/",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 48.5
+  },
+  {
    "page": "/hopskipdrive-pay-2026/",
    "clicks": 0,
    "impressions": 2,
@@ -778,8 +784,8 @@
   {
    "page": "/how-much-do-rover-sitters-make/",
    "clicks": 0,
-   "impressions": 9,
-   "position": 33.7
+   "impressions": 11,
+   "position": 34
   },
   {
    "page": "/how-much-does-amazon-flex-pay/",
@@ -792,12 +798,6 @@
    "clicks": 0,
    "impressions": 1,
    "position": 20
-  },
-  {
-   "page": "/income-tax-calculator/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 8
   }
  ],
  "indexnow_key": "0abdc53f622bf359b4b9ac38648e5715"
