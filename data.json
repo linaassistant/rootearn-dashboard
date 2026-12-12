@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:03:09.612920Z",
+ "generated": "2026-12-12T05:03:10.223637Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
@@ -11,15 +11,15 @@
   },
   "d7": {
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 17,
    "ctr": 0,
-   "position": 44.3
+   "position": 40.5
   },
   "d28": {
    "clicks": 0,
-   "impressions": 46,
+   "impressions": 51,
    "ctr": 0,
-   "position": 46.7
+   "position": 45.2
   },
   "indexed": 64,
   "total_urls": 82,
@@ -28,9 +28,9 @@
  },
  "coverage_states": {
   "Submitted and indexed": 64,
-  "Discovered - currently not indexed": 7,
-  "URL is unknown to Google": 9,
-  "Crawled - currently not indexed": 2
+  "Discovered - currently not indexed": 14,
+  "Crawled - currently not indexed": 2,
+  "URL is unknown to Google": 2
  },
  "pending": [
   {
@@ -47,7 +47,7 @@
   },
   {
    "url": "https://rootearn.com/contact/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fcontact%2F"
   },
@@ -59,13 +59,13 @@
   },
   {
    "url": "https://rootearn.com/disclaimer/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdisclaimer%2F"
   },
   {
    "url": "https://rootearn.com/doordash-driver-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdoordash-driver-pay-2026%2F"
   },
@@ -83,7 +83,7 @@
   },
   {
    "url": "https://rootearn.com/favor-delivery-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Ffavor-delivery-pay-2026%2F"
   },
@@ -113,7 +113,7 @@
   },
   {
    "url": "https://rootearn.com/make-money-online-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fmake-money-online-2026%2F"
   },
@@ -125,13 +125,13 @@
   },
   {
    "url": "https://rootearn.com/shipt-shopper-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fshipt-shopper-pay-2026%2F"
   },
   {
    "url": "https://rootearn.com/terms/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fterms%2F"
   },
@@ -253,7 +253,7 @@
   },
   {
    "url": "https://rootearn.com/contact/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fcontact%2F"
   },
@@ -271,13 +271,13 @@
   },
   {
    "url": "https://rootearn.com/disclaimer/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdisclaimer%2F"
   },
   {
    "url": "https://rootearn.com/doordash-driver-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fdoordash-driver-pay-2026%2F"
   },
@@ -307,7 +307,7 @@
   },
   {
    "url": "https://rootearn.com/favor-delivery-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Ffavor-delivery-pay-2026%2F"
   },
@@ -475,7 +475,7 @@
   },
   {
    "url": "https://rootearn.com/make-money-online-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fmake-money-online-2026%2F"
   },
@@ -553,7 +553,7 @@
   },
   {
    "url": "https://rootearn.com/shipt-shopper-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fshipt-shopper-pay-2026%2F"
   },
@@ -589,7 +589,7 @@
   },
   {
    "url": "https://rootearn.com/terms/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fterms%2F"
   },
@@ -637,11 +637,6 @@
   }
  ],
  "daily": [
-  {
-   "date": "2026-11-26",
-   "clicks": 0,
-   "impressions": 1
-  },
   {
    "date": "2026-11-27",
    "clicks": 0,
@@ -706,20 +701,25 @@
    "date": "2026-12-09",
    "clicks": 0,
    "impressions": 0
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 5
   }
  ],
  "top_pages": [
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 5,
-   "position": 52
+   "impressions": 7,
+   "position": 48.4
   },
   {
    "page": "/1099-tax-calculator/",
    "clicks": 0,
-   "impressions": 1,
-   "position": 7
+   "impressions": 2,
+   "position": 7.5
   },
   {
    "page": "/401k-contribution-calculator/",
@@ -730,14 +730,14 @@
   {
    "page": "/about/",
    "clicks": 0,
-   "impressions": 1,
-   "position": 2
+   "impressions": 2,
+   "position": 2.5
   },
   {
    "page": "/all-articles/",
    "clicks": 0,
-   "impressions": 1,
-   "position": 5
+   "impressions": 2,
+   "position": 5.5
   },
   {
    "page": "/best-side-hustles-2026/",
@@ -772,20 +772,20 @@
   {
    "page": "/gopuff-driver-pay-2026/",
    "clicks": 0,
-   "impressions": 2,
-   "position": 48.5
+   "impressions": 3,
+   "position": 34
   },
   {
    "page": "/hopskipdrive-pay-2026/",
    "clicks": 0,
-   "impressions": 2,
-   "position": 23.5
+   "impressions": 3,
+   "position": 16.3
   },
   {
    "page": "/how-much-do-rover-sitters-make/",
    "clicks": 0,
-   "impressions": 14,
-   "position": 37.4
+   "impressions": 15,
+   "position": 35.4
   },
   {
    "page": "/how-much-does-amazon-flex-pay/",
