@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:02:13.819757Z",
+ "generated": "2026-12-16T23:02:14.649633Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
@@ -28,8 +28,9 @@
  },
  "coverage_states": {
   "Submitted and indexed": 73,
-  "Discovered - currently not indexed": 8,
-  "Crawled - currently not indexed": 1
+  "Discovered - currently not indexed": 7,
+  "Crawled - currently not indexed": 1,
+  "URL is unknown to Google": 1
  },
  "pending": [
   {
@@ -82,7 +83,7 @@
   },
   {
    "url": "https://rootearn.com/make-money-online-2026/",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fmake-money-online-2026%2F"
   }
@@ -420,7 +421,7 @@
   },
   {
    "url": "https://rootearn.com/make-money-online-2026/",
-   "state": "Discovered - currently not indexed",
+   "state": "URL is unknown to Google",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Fmake-money-online-2026%2F"
   },
