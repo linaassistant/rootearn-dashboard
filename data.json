@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-20T04:02:28.697557Z",
+ "generated": "2026-12-20T05:02:16.315559Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
   "today": {
-   "clicks": 1,
-   "impressions": 136,
-   "ctr": 0.74,
-   "position": 10.1
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0.0,
+   "position": 0.0
   },
   "d7": {
-   "clicks": 0,
-   "impressions": 8,
-   "ctr": 0,
-   "position": 57.6
+   "clicks": 1,
+   "impressions": 143,
+   "ctr": 0.7,
+   "position": 12.3
   },
   "d28": {
-   "clicks": 0,
-   "impressions": 51,
-   "ctr": 0,
-   "position": 44.6
+   "clicks": 1,
+   "impressions": 186,
+   "ctr": 0.54,
+   "position": 19.3
   },
   "indexed": 73,
   "total_urls": 82,
@@ -28,9 +28,8 @@
  },
  "coverage_states": {
   "Submitted and indexed": 73,
-  "Discovered - currently not indexed": 7,
-  "Crawled - currently not indexed": 1,
-  "URL is unknown to Google": 1
+  "Discovered - currently not indexed": 8,
+  "Crawled - currently not indexed": 1
  },
  "pending": [
   {
@@ -53,7 +52,7 @@
   },
   {
    "url": "https://rootearn.com/favor-delivery-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Ffavor-delivery-pay-2026%2F"
   },
@@ -253,7 +252,7 @@
   },
   {
    "url": "https://rootearn.com/favor-delivery-pay-2026/",
-   "state": "URL is unknown to Google",
+   "state": "Discovered - currently not indexed",
    "crawl": "",
    "gsc": "https://search.google.com/search-console/inspect?resource_id=sc-domain%3Arootearn.com&id=https%3A%2F%2Frootearn.com%2Ffavor-delivery-pay-2026%2F"
   },
@@ -584,11 +583,6 @@
  ],
  "daily": [
   {
-   "date": "2026-12-04",
-   "clicks": 0,
-   "impressions": 4
-  },
-  {
    "date": "2026-12-05",
    "clicks": 0,
    "impressions": 3
@@ -652,14 +646,25 @@
    "date": "2026-12-17",
    "clicks": 0,
    "impressions": 1
+  },
+  {
+   "date": "2026-12-18",
+   "clicks": 1,
+   "impressions": 136
   }
  ],
  "top_pages": [
   {
+   "page": "/how-much-do-rover-sitters-make/",
+   "clicks": 1,
+   "impressions": 38,
+   "position": 19.8
+  },
+  {
    "page": "/",
    "clicks": 0,
-   "impressions": 8,
-   "position": 49
+   "impressions": 11,
+   "position": 37.2
   },
   {
    "page": "/1099-tax-calculator/",
@@ -704,10 +709,22 @@
    "position": 3
   },
   {
+   "page": "/credit-score-range-2026/",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6.7
+  },
+  {
+   "page": "/doordash-driver-pay-2026/",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 1.7
+  },
+  {
    "page": "/gig-apps-same-day-pay-2026/",
    "clicks": 0,
-   "impressions": 1,
-   "position": 18
+   "impressions": 5,
+   "position": 10.2
   },
   {
    "page": "/gig-net-pay-calculator/",
@@ -718,32 +735,14 @@
   {
    "page": "/gopuff-driver-pay-2026/",
    "clicks": 0,
-   "impressions": 3,
-   "position": 34
+   "impressions": 6,
+   "position": 25.2
   },
   {
    "page": "/hopskipdrive-pay-2026/",
    "clicks": 0,
-   "impressions": 3,
-   "position": 16.3
-  },
-  {
-   "page": "/how-much-do-rover-sitters-make/",
-   "clicks": 0,
-   "impressions": 16,
-   "position": 35
-  },
-  {
-   "page": "/how-much-does-amazon-flex-pay/",
-   "clicks": 0,
-   "impressions": 9,
-   "position": 47
-  },
-  {
-   "page": "/how-much-does-taskrabbit-pay-2026/",
-   "clicks": 0,
-   "impressions": 1,
-   "position": 20
+   "impressions": 14,
+   "position": 10.9
   }
  ],
  "indexnow_key": "0abdc53f622bf359b4b9ac38648e5715"
