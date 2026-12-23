@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-23T04:00:45.089473Z",
+ "generated": "2026-12-23T05:00:44.714277Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
   "today": {
    "clicks": 0,
    "impressions": 0,
-   "ctr": 0,
-   "position": 0
+   "ctr": 0.0,
+   "position": 0.0
   },
   "d7": {
    "clicks": 2,
-   "impressions": 285,
+   "impressions": 284,
    "ctr": 0.7,
    "position": 11.4
   },
@@ -30,11 +30,6 @@
  "pending": [],
  "url_states": [],
  "daily": [
-  {
-   "date": "2026-12-07",
-   "clicks": 0,
-   "impressions": 3
-  },
   {
    "date": "2026-12-08",
    "clicks": 0,
@@ -99,6 +94,11 @@
    "date": "2026-12-20",
    "clicks": 0,
    "impressions": 8
+  },
+  {
+   "date": "2026-12-21",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "top_pages": [
