@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T04:00:44.631933Z",
+ "generated": "2026-12-24T05:00:44.619445Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
   "today": {
    "clicks": 0,
    "impressions": 0,
-   "ctr": 0,
-   "position": 0
+   "ctr": 0.0,
+   "position": 0.0
   },
   "d7": {
    "clicks": 2,
@@ -17,9 +17,9 @@
   },
   "d28": {
    "clicks": 2,
-   "impressions": 330,
+   "impressions": 329,
    "ctr": 0.61,
-   "position": 16.2
+   "position": 16.1
   },
   "indexed": 0,
   "total_urls": 0,
@@ -30,11 +30,6 @@
  "pending": [],
  "url_states": [],
  "daily": [
-  {
-   "date": "2026-12-08",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-12-09",
    "clicks": 0,
@@ -99,6 +94,11 @@
    "date": "2026-12-21",
    "clicks": 0,
    "impressions": 0
+  },
+  {
+   "date": "2026-12-22",
+   "clicks": 0,
+   "impressions": 0
   }
  ],
  "top_pages": [
@@ -111,8 +111,8 @@
   {
    "page": "/how-much-do-rover-sitters-make/",
    "clicks": 1,
-   "impressions": 62,
-   "position": 15.4
+   "impressions": 61,
+   "position": 14.8
   },
   {
    "page": "/",
