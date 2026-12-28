@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27T23:00:44.526060Z",
+ "generated": "2026-12-28T00:00:44.489161Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
   "today": {
    "clicks": 0,
-   "impressions": 0,
-   "ctr": 0.0,
-   "position": 0.0
+   "impressions": 3,
+   "ctr": 0,
+   "position": 50.7
   },
   "d7": {
    "clicks": 1,
