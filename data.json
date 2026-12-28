@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-28T04:00:44.513463Z",
+ "generated": "2026-12-28T05:00:44.734581Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
   "today": {
    "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 50.7
+   "impressions": 0,
+   "ctr": 0.0,
+   "position": 0.0
   },
   "d7": {
-   "clicks": 1,
-   "impressions": 146,
-   "ctr": 0.68,
-   "position": 12.1
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 24.5
   },
   "d28": {
    "clicks": 2,
    "impressions": 322,
    "ctr": 0.62,
-   "position": 15.5
+   "position": 15.4
   },
   "indexed": 0,
   "total_urls": 0,
@@ -30,11 +30,6 @@
  "pending": [],
  "url_states": [],
  "daily": [
-  {
-   "date": "2026-12-12",
-   "clicks": 0,
-   "impressions": 0
-  },
   {
    "date": "2026-12-13",
    "clicks": 0,
@@ -99,6 +94,11 @@
    "date": "2026-12-25",
    "clicks": 0,
    "impressions": 0
+  },
+  {
+   "date": "2026-12-26",
+   "clicks": 0,
+   "impressions": 3
   }
  ],
  "top_pages": [
@@ -111,14 +111,14 @@
   {
    "page": "/how-much-do-rover-sitters-make/",
    "clicks": 1,
-   "impressions": 60,
-   "position": 15.0
+   "impressions": 62,
+   "position": 16.3
   },
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 11,
-   "position": 44.8
+   "impressions": 10,
+   "position": 37
   },
   {
    "page": "/1099-tax-calculator/",
@@ -171,8 +171,8 @@
   {
    "page": "/how-much-does-amazon-flex-pay/",
    "clicks": 0,
-   "impressions": 3,
-   "position": 45
+   "impressions": 2,
+   "position": 63
   },
   {
    "page": "/how-much-does-doordash-pay/",
