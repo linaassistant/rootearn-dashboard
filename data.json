@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:00:44.671222Z",
+ "generated": "2027-01-02T05:35:05.354551Z",
  "site": "rootearn.com",
  "sitemap": "https://rootearn.com/sitemap_index.xml",
  "kpi": {
@@ -11,15 +11,15 @@
   },
   "d7": {
    "clicks": 0,
-   "impressions": 219,
+   "impressions": 370,
    "ctr": 0,
-   "position": 24.0
+   "position": 23.3
   },
   "d28": {
    "clicks": 2,
-   "impressions": 526,
-   "ctr": 0.38,
-   "position": 18.1
+   "impressions": 677,
+   "ctr": 0.3,
+   "position": 19.0
   },
   "indexed": 0,
   "total_urls": 0,
@@ -30,11 +30,6 @@
  "pending": [],
  "url_states": [],
  "daily": [
-  {
-   "date": "2026-12-17",
-   "clicks": 0,
-   "impressions": 1
-  },
   {
    "date": "2026-12-18",
    "clicks": 1,
@@ -99,32 +94,37 @@
    "date": "2026-12-30",
    "clicks": 0,
    "impressions": 192
+  },
+  {
+   "date": "2026-12-31",
+   "clicks": 0,
+   "impressions": 151
   }
  ],
  "top_pages": [
   {
    "page": "/hopskipdrive-pay-2026/",
    "clicks": 1,
-   "impressions": 49,
-   "position": 14.7
+   "impressions": 55,
+   "position": 14.0
   },
   {
    "page": "/how-much-do-rover-sitters-make/",
    "clicks": 1,
-   "impressions": 113,
-   "position": 14.2
+   "impressions": 149,
+   "position": 13.6
   },
   {
    "page": "/",
    "clicks": 0,
-   "impressions": 10,
-   "position": 30.9
+   "impressions": 13,
+   "position": 31.2
   },
   {
    "page": "/1099-tax-calculator/",
    "clicks": 0,
-   "impressions": 1,
-   "position": 8
+   "impressions": 2,
+   "position": 15.5
   },
   {
    "page": "/about/",
@@ -147,13 +147,13 @@
   {
    "page": "/best-side-hustles-2026/",
    "clicks": 0,
-   "impressions": 1,
-   "position": 52
+   "impressions": 2,
+   "position": 63
   },
   {
    "page": "/budgeting-apps-2026-best-free-compared/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 5,
    "position": 11
   },
   {
@@ -177,14 +177,14 @@
   {
    "page": "/gig-apps-same-day-pay-2026/",
    "clicks": 0,
-   "impressions": 13,
-   "position": 8.8
+   "impressions": 20,
+   "position": 9.3
   },
   {
    "page": "/gopuff-driver-pay-2026/",
    "clicks": 0,
-   "impressions": 21,
-   "position": 26
+   "impressions": 22,
+   "position": 25.2
   },
   {
    "page": "/how-much-does-doordash-pay/",
